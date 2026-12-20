@@ -1,5 +1,5 @@
 # Liftin-with-C
-This simple project showcases various modern lift/elevator configurations    
+This simple project showcases the most common elevator logic used in high-rise residential buildings           
 
 - When Bangalore traffic hits hard, your ever evolving curiosity and thought process suddenly start working at full capacity and all you can think of is how a lift / an elevator works.
 - I wrote this code while i was stuck in traffic but i gladly managed to optimise it further.
